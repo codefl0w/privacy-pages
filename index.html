@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App Privacy Policies | fl0w</title>
+  <meta name="description" content="Privacy policies for software applications developed by fl0w.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#151c2c">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="App Privacy Policies | fl0w">
+  <meta property="og:description" content="Privacy policies for software applications developed by fl0w.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://privacy.codefl0w.xyz">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="header-breadcrumb-wrap">
+      <a class="header-home" href="https://codefl0w.xyz" aria-label="Main Website">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 10.5 12 3l9 7.5"></path>
+          <path d="M5.5 9.5V21h13V9.5"></path>
+        </svg>
+      </a>
+      <ol class="breadcrumbs" aria-label="Breadcrumb">
+        <li><a href="https://codefl0w.xyz">codefl0w.xyz</a></li>
+        <li><span aria-current="page">Privacy Directory</span></li>
+      </ol>
+    </div>
+    <h1 id="animated-title" data-title="App Privacy Policies"></h1>
+  </header>
+
+  <main>
+    <div class="meta-info">
+      <div>
+        <span class="about-badge">Privacy Directory</span>
+      </div>
+      <div>Select an application below to view its privacy policy</div>
+    </div>
+
+    <h2 class="section-title">Applications</h2>
+
+    <div class="app-grid">
+      <!-- Speye Card -->
+      <a href="speye" class="app-card">
+        <div class="app-card-header">
+          <img src="assets/img/speye-logo.svg" alt="Speye Icon" class="app-icon">
+          <div class="app-info">
+            <span class="app-name">Speye</span>
+            <span class="app-tag">Android App</span>
+          </div>
+        </div>
+        <p class="app-desc">Privacy policy and data retention details for Speye application.</p>
+        <div class="app-action">
+          View Privacy Policy
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </a>
+
+      <!-- Future apps can be added here -->
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__left">
+      &copy; 2026 fl0w &middot; privacy.codefl0w.xyz
+    </div>
+    <div class="site-footer__right">
+      <a href="https://codefl0w.xyz">Main Site</a>
+      <span class="site-footer__sep">&middot;</span>
+      <a href="https://codefl0w.xyz/contact">Contact</a>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const h1 = document.getElementById("animated-title");
+      const fullTitle = h1.getAttribute("data-title") || "";
+      const delay = 80;
+
+      let i = 0;
+      function typeNext() {
+        if (i <= fullTitle.length) {
+          const partial = fullTitle.slice(0, i);
+          h1.innerHTML = `<span class="bracket">&lt;</span><span class="title-text">${partial}</span><span class="bracket">&gt;</span>`;
+          i++;
+          setTimeout(typeNext, delay);
+        }
+      }
+
+      typeNext();
+    });
+  </script>
+</body>
+</html>
