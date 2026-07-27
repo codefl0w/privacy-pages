@@ -1,2 +1,1 @@
-# piracy-pages
-piracy.codefl0w.xyz
+privacy.codefl0w.xyz
