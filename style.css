@@ -33,6 +33,103 @@ body.theme-speye .site-footer {
   border-top: 1px solid #1a1a24;
 }
 
+/* Virality Theme Override (Pure OLED black + #FE2C55 primary + #25F4EE cyan) */
+body.theme-virality {
+  background: #000000;
+  color: #f2f2f5;
+}
+
+body.theme-virality header {
+  background: #0b0b0e;
+  border-bottom: 1px solid #1f1f24;
+  padding: 1.5rem 1rem 0.95rem;
+  color: #fe2c55;
+}
+
+body.theme-virality .header-home {
+  background: #fe2c55;
+  color: #ffffff;
+}
+
+body.theme-virality .breadcrumbs span[aria-current="page"] {
+  color: #25f4ee;
+}
+
+body.theme-virality .speye-logo-large {
+  width: 96px;
+  border-radius: 22px;
+  filter: drop-shadow(0 0 18px rgba(254, 44, 85, 0.25));
+}
+
+body.theme-virality .speye-subtitle {
+  color: #25f4ee;
+}
+
+body.theme-virality .nav-tabs {
+  border-bottom-color: #1f1f24;
+}
+
+body.theme-virality .nav-tab:hover {
+  background: rgba(254, 44, 85, 0.1);
+}
+
+body.theme-virality .nav-tab.active {
+  color: #ffffff;
+  background: rgba(254, 44, 85, 0.18);
+  box-shadow: inset 0 -2px 0 #fe2c55;
+}
+
+body.theme-virality .policy-card {
+  background: #121212;
+  border: 1px solid #232328;
+  border-radius: 14px;
+  box-shadow: none;
+}
+
+body.theme-virality .policy-card h2 {
+  color: #ffffff;
+}
+
+body.theme-virality .policy-card h2::after {
+  background: linear-gradient(90deg, rgba(254, 44, 85, 0.55), transparent);
+}
+
+body.theme-virality .highlight-box {
+  background: rgba(254, 44, 85, 0.08);
+  border-left-color: #fe2c55;
+}
+
+body.theme-virality .highlight-box.cyan {
+  background: rgba(37, 244, 238, 0.08);
+  border-left-color: #25f4ee;
+}
+
+body.theme-virality a {
+  color: #25f4ee;
+}
+
+body.theme-virality .faq-group-title {
+  color: #fe2c55;
+}
+
+body.theme-virality .faq-item {
+  background: #121212;
+  border-color: #232328;
+}
+
+body.theme-virality .faq-item:hover {
+  border-color: rgba(254, 44, 85, 0.45);
+}
+
+body.theme-virality .faq-icon {
+  stroke: #fe2c55;
+}
+
+body.theme-virality .site-footer {
+  background: #0b0b0e;
+  border-top: 1px solid #1f1f24;
+}
+
 /* === HEADER === */
 header {
   background: #1b223a;

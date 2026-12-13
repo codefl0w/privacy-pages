@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108" role="img" aria-label="Virality Logo">
+  <defs>
+    <radialGradient id="vBg" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#18181F"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+  </defs>
+  <rect width="108" height="108" rx="24" fill="url(#vBg)"/>
+  <g transform="translate(-2.4,-1.2)" stroke="#25F4EE" stroke-width="5.6" stroke-linecap="round" fill="none">
+    <path d="M34 47 V61 M44 39 V69 M54 31 V77 M64 41 V67 M74 47 V61"/>
+  </g>
+  <g transform="translate(2.4,1.2)" stroke="#FE2C55" stroke-width="5.6" stroke-linecap="round" fill="none">
+    <path d="M34 47 V61 M44 39 V69 M54 31 V77 M64 41 V67 M74 47 V61"/>
+  </g>
+  <g stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round" fill="none">
+    <path d="M34 47 V61 M44 39 V69 M54 31 V77 M64 41 V67 M74 47 V61"/>
+  </g>
+</svg>
